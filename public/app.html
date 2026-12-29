@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My lists</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <strong>To-do</strong>
+    <span><span id="who"></span> <button id="logout">Log out</button></span>
+  </header>
+  <p id="error" class="error banner" role="alert"></p>
+  <div class="layout">
+    <nav class="card">
+      <h2>My lists</h2>
+      <form id="new-list" class="row">
+        <input name="name" aria-label="New list name" placeholder="New list name" maxlength="100">
+        <button class="primary">Create</button>
+      </form>
+      <ul id="lists"></ul>
+      <p id="no-lists" class="muted" hidden>No lists yet. Create one above.</p>
+    </nav>
+    <main class="card">
+      <p id="pick" class="muted">Select a list.</p>
+      <section id="detail" hidden>
+        <div class="row">
+          <h2 id="list-name"></h2>
+          <button id="rename">Rename</button>
+          <button id="delete-list" class="danger">Delete list</button>
+        </div>
+        <p id="open-count" class="muted"></p>
+        <form id="new-item" class="row">
+          <input name="text" aria-label="New item" placeholder="Add an item" maxlength="500">
+          <button class="primary">Add</button>
+        </form>
+        <ul id="items"></ul>
+      </section>
+    </main>
+  </div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

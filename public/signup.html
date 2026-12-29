@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Sign up</h1>
+    <form id="auth-form" data-action="signup" method="post" novalidate>
+      <label for="identifier">Email or username</label>
+      <input id="identifier" name="identifier" autocomplete="username" autocapitalize="none" maxlength="254" autofocus>
+      <label for="password">Password (at least 8 characters)</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" maxlength="200">
+      <p id="error" class="error" role="alert"></p>
+      <button class="primary" type="submit">Create account</button>
+    </form>
+    <p>Already registered? <a href="/login">Log in</a></p>
+  </main>
+  <script src="/assets/auth.js"></script>
+</body>
+</html>
