@@ -2,7 +2,7 @@
 
 A small multi-user to-do list: sign up, keep several lists, tick items off.
 
-**Live URL:** _add after deploying_
+**Live URL:** [_add after deploying_](https://todo-app-yn8p.onrender.com)
 
 ## Stack
 Node.js, Express 5, PostgreSQL, plain HTML/CSS/JavaScript (no build step).
